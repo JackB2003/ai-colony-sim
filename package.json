@@ -1,0 +1,14 @@
+{
+  "name": "ai-colony",
+  "version": "1.0.0",
+  "description": "A small colony simulation where citizens are AI agents. The economy, aging and births are plain code; the AI decides only at key moments.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "sim": "node --disable-warning=ExperimentalWarning scripts/run.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "repository": { "type": "git", "url": "git+https://github.com/JackB2003/ai-colony-sim.git" }
+}

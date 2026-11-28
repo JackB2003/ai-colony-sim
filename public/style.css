@@ -75,8 +75,8 @@ main { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(300px, 1fr)
 .chron li { font-size: 13px; }
 .chron b { color: var(--muted); font-weight: 400; margin-right: 6px; }
 
-#dBody .row { display: flex; justify-content: space-between; gap: 10px; padding: 2px 0; }
-#dBody .row span:first-child { color: var(--muted); }
+#dBody .row, #aiBox .row { display: flex; justify-content: space-between; gap: 10px; padding: 2px 0; }
+#dBody .row span:first-child, #aiBox .row span:first-child { color: var(--muted); }
 #dBody h3 { margin: 12px 0 4px; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
 #dBody ul { margin: 0; padding-left: 16px; }
 .bar { height: 6px; background: var(--edge); border-radius: 3px; overflow: hidden; margin: 3px 0 8px; }
